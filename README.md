@@ -170,6 +170,8 @@ The `detectors/` directory contains constructs for building gene circuits that r
 - `pT7-EsaO-EsaO-mNG-linear.gb` — T7-[EsaO]2-mNG-T7term, 1118 bp. The reference reporter: two EsaO operator sites between the T7 promoter and mNeonGreen
 - `pT7-EsaO-mNG-linear.gb` — T7-[EsaO]-mNG-T7term, 1098 bp. The one-operator reporter, run alongside the two-operator one for comparison
 
+> **Notice: two of these constructs contain a patented reporter.** `pT7-EsaO-EsaO-mNG-linear.gb` and `pT7-EsaO-mNG-linear.gb` encode mNeonGreen, which [its supplier lists](https://reagents.allelebiotech.com/mneongreen/) as subject to United States patent 10,221,221. The CERN-OHL-P-2.0 license on this repository covers only rights its licensors hold, so it does not give permission to make or use mNeonGreen. That permission has to come from the patent holder. `pT7-EsaR-D91G-linear.gb` does not contain mNeonGreen.
+
 **`detectors/quorum-sensing/`** — BjaI/BjaR quorum sensing system from *Bradyrhizobium japonicum*:
 - `pOpen-pT7-bjaI.gb` — BjaI synthase (signal production)
 - `pOpen-bjaR-GFP-native.gb` — BjaR receptor fused to GFP reporter under native promoter. Used in an _E. coli_ strain as a reporter for signal emitted by a syncell with bjaI.
